@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Pomodoro",
+    "description": "Adds a Pomodoro entry under the composer: open the overlay to focus for 25 minutes by default with a 5-minute short break, big start/pause/reset buttons and a ring countdown. When focus ends it says the focus session is over and starts the break automatically; the break end is announced too. Closing the overlay keeps the timer running, and the durations sync to .dsh/pomodoro-ui/settings.json in the workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}
